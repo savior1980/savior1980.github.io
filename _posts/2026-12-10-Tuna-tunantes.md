@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Instalad Tuna tunantes"
+title: "Instalar Tuna no es una tontuna, ¡tunantes!"
 date: 2026-12-10 10:08:43 +0100
 categories: paranoia personal, Apple
 comments: true
