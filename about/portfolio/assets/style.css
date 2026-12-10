@@ -1,0 +1,23 @@
+*{box-sizing:border-box}body{margin:0;background:#e9ecf1;font:15px/1.5 "Segoe UI",Helvetica,Arial,sans-serif;color:#2b3340}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
+.cv{display:grid;grid-template-columns:300px 1fr;max-width:1100px;margin:24px auto;background:#f7f8fb;box-shadow:0 8px 30px #0003}
+.side{background:#232a36;color:#dfe4ec;padding:32px 28px}
+.photo{width:180px;height:180px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 24px;border:4px solid #3a4352}
+.side h2{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#fff;margin:28px 0 10px;padding-top:20px;border-top:1px solid #3a4352}
+.side h3{font-size:14px;margin:12px 0 2px;color:#fff}.side p{margin:0;color:#aab3c2;font-size:14px}
+.side ul{list-style:none;padding:0;margin:0}.side li{padding:3px 0;font-size:14px}.contact li{color:#c5ccd8}
+.main{padding:36px 40px}
+h1{font-size:46px;line-height:1.1;margin:0;color:#1d2330}.role{letter-spacing:.3em;text-transform:uppercase;font-weight:600;margin:6px 0 0}
+.tag{color:#7d89a8;letter-spacing:.15em;text-transform:uppercase;font-size:12px;margin:4px 0 20px}
+.values{display:grid;grid-template-columns:1fr 280px;gap:24px;align-items:center}
+.values h2{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#4a5a86}.values img{width:100%}.note{font-style:italic;color:#5c6677}
+.sec{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#273049;border-bottom:1px solid #d5d9e2;padding-bottom:8px;margin:32px 0 16px}
+.kpis,.ach{display:grid;gap:14px}.kpis{grid-template-columns:repeat(4,1fr)}.ach{grid-template-columns:repeat(3,1fr)}
+.kpis div,.ach div{background:#eceff5;border-radius:8px;padding:14px}
+.kpis b{display:block;font-size:26px;color:#273049}.kpis span{font-weight:600;display:block}.kpis small{color:#6b7587}
+.ach b{color:#c8102e;font-size:20px}.ach h3{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:4px 0}.ach p{margin:0;font-size:14px}
+.exp article{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid #e0e3ea}
+.exp .logo{width:100px;height:auto;max-height:70px;object-fit:contain}
+.exp h3{margin:0 0 6px;font-size:16px}.exp h3 span{display:block;font-weight:400;font-size:13px;color:#7d89a8}.exp p{margin:0 0 6px}
+@media(max-width:800px){.cv{grid-template-columns:1fr;margin:0}.values{grid-template-columns:1fr}.kpis,.ach{grid-template-columns:1fr 1fr}.exp article{grid-template-columns:1fr}.main{padding:24px}}
+@media print{body{background:#fff}.cv{box-shadow:none;margin:0}}
